@@ -14,7 +14,10 @@ export HADOOP_CLASSPATH=${JAVA_HOME}/lib/tools.jar
 ```bash
 $ bin/hadoop com.sun.tools.javac.Main WordCount.java
 $ jar cf wc.jar WordCount*.class
-```
-### 4. 
+``` 
+
+### 4.
 ![](http://i.imgur.com/DXJ06ML.png)
 ![](http://i.imgur.com/WW50loA.png)
+
+More detail: http://hadoop.apache.org/docs/current/hadoop-mapreduce-client/hadoop-mapreduce-client-core/MapReduceTutorial.html
