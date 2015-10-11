@@ -16,5 +16,5 @@ $ bin/hadoop com.sun.tools.javac.Main WordCount.java
 $ jar cf wc.jar WordCount*.class
 ```
 ### 4. 
-![](http://imgur.com/WW50loA)
-![](http://imgur.com/DXJ06ML)
+![](http://i.imgur.com/DXJ06ML.png)
+![](http://i.imgur.com/WW50loA.png)
