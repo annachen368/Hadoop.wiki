@@ -15,4 +15,6 @@ export HADOOP_CLASSPATH=${JAVA_HOME}/lib/tools.jar
 $ bin/hadoop com.sun.tools.javac.Main WordCount.java
 $ jar cf wc.jar WordCount*.class
 ```
-4.
+### 4. 
+![](https://github.com/annachen368/Hadoop/wiki)
+![](https://github.com/annachen368/Hadoop/wiki)
