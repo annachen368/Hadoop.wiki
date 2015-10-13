@@ -4,7 +4,7 @@
 
 3. Check **Billing & Cost Management** to make sure there is no additional cost
 
-4.
+4. Connect instance
 Your key must not be publicly viewable for SSH to work. Use this command if needed:
 chmod 400 xxx.pem
 
