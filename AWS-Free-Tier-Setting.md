@@ -26,5 +26,10 @@ In Ubuntu, install sshd client and server with these commands: <br>
 sudo apt-get install openssh-client
 sudo apt-get install openssh-server
 ```
-Then, to restart sshd, type: <br>
-`` sudo /etc/init.d/ssh restart ``
+
+6. change the user to sudoer <br>
+> username is not in the sudoers file. This incident will be reported. <br>
+`` sudo usermod -aG sudo,adm yourname `` <br>
+
+7. Then, to restart sshd, type: <br>
+`` sudo /etc/init.d/ssh restart `` <br>
