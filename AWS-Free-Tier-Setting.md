@@ -12,19 +12,19 @@ Connect to your instance using its Public IP
 Example:
 ssh -i "xxx.pem" ubuntu@xx.xx.xx.xx
 
-5. If you want to login without xxx.pem: 
-First login with xxx.pem (see Step 4) then do as follow:
-(a) $ sudo adduser yourname [Enter]
-(b) Edit /etc/ssh/sshd_config setting
+5.If you want to login without xxx.pem:  <br>
+First login with xxx.pem (see Step 4) then do as follow: <br>
+(a) $ sudo adduser yourname [Enter] <br>
+(b) Edit /etc/ssh/sshd_config setting <br>
 
-`` PasswordAuthentication yes ``
-(c) Restart the sshd with
-$ sudo service sshd restart
-or 
-In Ubuntu, install sshd client and server with these commands:
+`` PasswordAuthentication yes ``<br>
+(c) Restart the sshd with<br>
+`` $ sudo service sshd restart `` <br>
+or <br>
+In Ubuntu, install sshd client and server with these commands: <br>
 ``` bash
 sudo apt-get install openssh-client
 sudo apt-get install openssh-server
 ```
-Then, to restart sshd, type:
+Then, to restart sshd, type: <br>
 `` sudo /etc/init.d/ssh restart ``
