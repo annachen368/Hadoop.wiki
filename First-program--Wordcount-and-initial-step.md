@@ -20,7 +20,7 @@ http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/SingleCl
 The hadoop daemon log output is written to the $HADOOP_LOG_DIR directory (defaults to$HADOOP_HOME/logs).<br>
 3. Browse the web interface for the NameNode; by default it is available at:<br>
 
-NameNode - http://localhost:50070/<br>
+> NameNode - http://localhost:50070/<br>
 
 ### 3. Run the following command:
 ```bash
