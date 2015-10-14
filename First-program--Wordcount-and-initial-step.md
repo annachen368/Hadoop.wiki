@@ -11,10 +11,11 @@ export HADOOP_CLASSPATH=${JAVA_HOME}/lib/tools.jar
 ```
 
 (Pseudo-Distributed Mode)<br>
+http://hadoop.apache.org/docs/current/hadoop-project-dist/hadoop-common/SingleCluster.html#Pseudo-Distributed_Operation<br>
 1. Format the filesystem: <br>
-  $ bin/hdfs namenode -format <br>
+  `$ bin/hdfs namenode -format` <br>
 2. Start NameNode daemon and DataNode daemon:<br>
-  $ sbin/start-dfs.sh<br>
+  `$ sbin/start-dfs.sh`<br>
 
 The hadoop daemon log output is written to the $HADOOP_LOG_DIR directory (defaults to$HADOOP_HOME/logs).<br>
 3. Browse the web interface for the NameNode; by default it is available at:<br>
